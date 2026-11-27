@@ -442,6 +442,21 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:200;op
   .notif__tx span{font-size:9px}
   .hero h1{font-size:8.4vw}
 }
+/* ===== HERO DESKTOP: foto estendida até a lateral direita da tela ===== */
+@media (min-width:961px){
+  /* a caixa da foto vai até a borda direita da janela */
+  .hero__photo{right:calc(-1 * max(0px, (100vw - var(--max)) / 2));overflow:hidden;mask-image:none;-webkit-mask-image:none}
+  /* foto com tamanho fixo pela altura, ancorada à esquerda; some suave só no fim dela */
+  .hero__photo img{position:absolute;top:0;left:calc(max(520px, min(86svh, 820px)) * -0.139 - 12.5px);width:auto;max-width:none;height:116%;
+    -webkit-mask-image:linear-gradient(90deg,#000 70%,transparent 100%);mask-image:linear-gradient(90deg,#000 70%,transparent 100%)}
+  /* esfumaçado só em cima, embaixo e à esquerda (o lado direito fica livre) */
+  .hero__photo::before{background:linear-gradient(180deg,var(--bg) 0%,transparent 12%,transparent 62%,var(--bg) 97%),linear-gradient(90deg,var(--bg) 0%,transparent 24%)}
+  /* luz verde no canto direito, fora do rosto */
+  .hero__photo::after{background:radial-gradient(ellipse 28% 50% at 100% 32%,rgba(43,255,59,.32),transparent 70%),radial-gradient(ellipse 36% 46% at 10% 30%,rgba(43,255,59,.2),transparent 70%)}
+  /* notificações da direita mais para a lateral, fora do microfone */
+  .notifs--r{right:calc(24px - max(0px, (100vw - var(--max)) / 2));top:64%;width:236px}
+}
+
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
