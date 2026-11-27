@@ -115,10 +115,11 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:200;op
 .hero__photo{position:absolute;inset:0;
   mask-image:radial-gradient(ellipse 58% 62% at 55% 45%,#000 45%,transparent 100%);
   -webkit-mask-image:radial-gradient(ellipse 58% 62% at 55% 45%,#000 45%,transparent 100%)}
-.hero__photo img{width:100%;height:112%;object-fit:cover;object-position:50% 18%;filter:contrast(1.08) saturate(.85) brightness(.95)}
+.hero__photo{top:-90px}
+.hero__photo img{width:100%;height:116%;object-fit:cover;object-position:33% 0;filter:contrast(1.08) saturate(.85) brightness(.95)}
 .hero__photo::after{content:"";position:absolute;inset:0;mix-blend-mode:screen;
   background:radial-gradient(ellipse 45% 60% at 85% 35%,rgba(43,255,59,.35),transparent 70%),radial-gradient(ellipse 40% 50% at 12% 30%,rgba(43,255,59,.22),transparent 70%)}
-.hero__photo::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,var(--bg) 0%,transparent 22%,transparent 60%,var(--bg) 96%),linear-gradient(90deg,var(--bg) 0%,transparent 25%,transparent 80%,var(--bg) 100%)}
+.hero__photo::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,var(--bg) 0%,transparent 12%,transparent 60%,var(--bg) 96%),linear-gradient(90deg,var(--bg) 0%,transparent 25%,transparent 80%,var(--bg) 100%)}
 
 /* notificações (ref. 1, 2 e 4) */
 .notifs{position:absolute;z-index:4;width:260px;display:flex;flex-direction:column;gap:10px;
@@ -360,7 +361,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:200;op
   .hero{padding:70px 0 30px;min-height:auto}
   .hero__grid{grid-template-columns:1fr;gap:0}
   .hero__visual{order:-1;height:min(66svh,620px);min-height:420px;margin:0 calc(var(--gutter) * -1)}
-  .hero__photo{mask-image:linear-gradient(180deg,#000 50%,transparent 96%);-webkit-mask-image:linear-gradient(180deg,#000 50%,transparent 96%)}
+  .hero__photo{top:0;mask-image:linear-gradient(180deg,#000 50%,transparent 96%);-webkit-mask-image:linear-gradient(180deg,#000 50%,transparent 96%)}
   .hero__photo img{height:108%;object-position:50% 12%}
   .hero__photo::before{display:none}
   .hero__glow{top:40%;width:140%}
@@ -392,7 +393,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:200;op
   .notif__tx b{font-size:11px}
   .notif__tx span{font-size:9.5px;overflow:visible}
   .notif__t{display:none}
-  .hero__photo img{height:106%;object-position:50% 0}
+  .hero__photo img{height:127%;object-position:50% 0;position:relative;top:-14%}
   .notifs--l{left:8px;top:48%}
   .notifs--r{right:8px;top:48%}
   .btn{width:100%;padding:19px 18px 19px 24px;font-size:14.5px}
